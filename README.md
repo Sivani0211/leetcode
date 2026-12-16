@@ -53,6 +53,7 @@
 | [1991-find-the-middle-index-in-array](https://github.com/Sivani0211/leetcode/tree/master/1991-find-the-middle-index-in-array) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Sivani0211/leetcode/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Sivani0211/leetcode/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
+| [2643-row-with-maximum-ones](https://github.com/Sivani0211/leetcode/tree/master/2643-row-with-maximum-ones) |
 ## Trie
 |  |
 | ------- |
@@ -214,4 +215,8 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Sivani0211/leetcode/tree/master/0141-linked-list-cycle) |
+## Matrix
+|  |
+| ------- |
+| [2643-row-with-maximum-ones](https://github.com/Sivani0211/leetcode/tree/master/2643-row-with-maximum-ones) |
 <!---LeetCode Topics End-->
