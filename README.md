@@ -54,6 +54,7 @@
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Sivani0211/leetcode/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Sivani0211/leetcode/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2643-row-with-maximum-ones](https://github.com/Sivani0211/leetcode/tree/master/2643-row-with-maximum-ones) |
+| [3033-modify-the-matrix](https://github.com/Sivani0211/leetcode/tree/master/3033-modify-the-matrix) |
 ## Trie
 |  |
 | ------- |
@@ -219,4 +220,5 @@
 |  |
 | ------- |
 | [2643-row-with-maximum-ones](https://github.com/Sivani0211/leetcode/tree/master/2643-row-with-maximum-ones) |
+| [3033-modify-the-matrix](https://github.com/Sivani0211/leetcode/tree/master/3033-modify-the-matrix) |
 <!---LeetCode Topics End-->
