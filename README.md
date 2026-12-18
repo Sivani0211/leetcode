@@ -221,4 +221,8 @@
 | ------- |
 | [2643-row-with-maximum-ones](https://github.com/Sivani0211/leetcode/tree/master/2643-row-with-maximum-ones) |
 | [3033-modify-the-matrix](https://github.com/Sivani0211/leetcode/tree/master/3033-modify-the-matrix) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/Sivani0211/leetcode/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
