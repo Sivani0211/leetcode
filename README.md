@@ -189,6 +189,7 @@
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/Sivani0211/leetcode/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0112-path-sum](https://github.com/Sivani0211/leetcode/tree/master/0112-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Sivani0211/leetcode/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0872-leaf-similar-trees](https://github.com/Sivani0211/leetcode/tree/master/0872-leaf-similar-trees) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -206,12 +207,14 @@
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/Sivani0211/leetcode/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0112-path-sum](https://github.com/Sivani0211/leetcode/tree/master/0112-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Sivani0211/leetcode/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0872-leaf-similar-trees](https://github.com/Sivani0211/leetcode/tree/master/0872-leaf-similar-trees) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Sivani0211/leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Sivani0211/leetcode/tree/master/0112-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Sivani0211/leetcode/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0872-leaf-similar-trees](https://github.com/Sivani0211/leetcode/tree/master/0872-leaf-similar-trees) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
